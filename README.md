@@ -11,7 +11,7 @@ Ego-Spiel in 3D für den Browser: Ein Forschungsschiff liegt in vier Zeiten zugl
 
 **Browser:** Das Spiel braucht WebGPU. Das können Chrome, Edge, Safari ab Version 26 und Firefox unter Windows und auf Macs mit Apple-Chip. Kann ein Browser es nicht, sagt das Spiel Bescheid und verweist auf den Prototyp.
 
-Beim ersten Start lädt der Browser rund 20 MB und richtet das Spiel einige Sekunden lang ein, danach geht es schneller. Auf einem schwächeren Rechner hilft es, in den Einstellungen die Grafik herunterzustellen. Am besten klingt es mit Kopfhörern, dafür gibt es in den Einstellungen Raumklang.
+Beim ersten Start lädt der Browser rund 17 MB und richtet das Spiel einige Sekunden lang ein, danach geht es schneller. Auf einem schwächeren Rechner hilft es, in den Einstellungen die Grafik herunterzustellen. Am besten klingt es mit Kopfhörern, dafür gibt es in den Einstellungen Raumklang.
 
 ## Steuerung
 

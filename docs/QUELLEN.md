@@ -8,8 +8,8 @@ Fotos, für den Browser umgerechnet.
 
 | Quelle | Aufnahmen |
 |---|---|
-| [Poly Haven](https://polyhaven.com) | brown_planks_09, denim_fabric, green_metal_rust, hessian_230, knitted_fleece, metal_plate_02, old_planks_02, raw_plank_wall, raw_wooden_floor_01, rusty_metal_02, rusty_metal_04, rusty_metal_05 |
-| [ambientCG](https://ambientcg.com) | Concrete044C, DiamondPlate008C, Ice003, Leather028, Metal024, Metal025, Metal038, PaintedMetal010, Rubber004, Snow006 |
+| [Poly Haven](https://polyhaven.com) | brown_planks_09, denim_fabric, green_metal_rust, hessian_230, knitted_fleece, metal_plate_02, old_planks_02, raw_wooden_floor_01, rusty_metal_02, rusty_metal_04, rusty_metal_05 |
+| [ambientCG](https://ambientcg.com) | Concrete044C, DiamondPlate008C, Ice003, Leather028, Metal024, Metal025, Metal038, PaintedMetal010, Rubber004 |
 
 ## Gegenstände
 
