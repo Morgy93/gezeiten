@@ -3,7 +3,7 @@
 Ego-Spiel in 3D für den Browser: Ein Forschungsschiff liegt in vier Zeiten zugleich, und die Zeiten ziehen hindurch wie Ebbe und Flut. Du hältst die Zeit an einzelnen Stellen an, kletterst über eine angehaltene Explosion und arbeitest mit deinen eigenen früheren Ichs zusammen. Auf Deutsch und Englisch, ohne Werbung.
 
 <img src="docs/bilder/laderaum.jpg" alt="Angehaltene Explosion im Laderaum" width="400"> <img src="docs/bilder/mondschacht.jpg" alt="Eisschollen im Mondschacht" width="400">
-<img src="docs/bilder/deck.jpg" alt="Das vereiste Deck unter dem Polarlicht" width="400"> <img src="docs/bilder/begegnung.jpg" alt="Das frühere Ich läuft durch den Vorraum" width="400">
+<img src="docs/bilder/deck.jpg" alt="Das vereiste Deck unter dem Polarlicht" width="400"> <img src="docs/bilder/begegnung.jpg" alt="Das frühere Ich kommt zur Tür herein" width="400">
 
 **[Jetzt spielen](https://morgy93.github.io/gezeiten/)**
 
@@ -11,7 +11,7 @@ Ego-Spiel in 3D für den Browser: Ein Forschungsschiff liegt in vier Zeiten zugl
 
 **Browser:** Das Spiel braucht WebGPU. Das können Chrome, Edge, Safari ab Version 26 und Firefox unter Windows und auf Macs mit Apple-Chip. Kann ein Browser es nicht, sagt das Spiel Bescheid und verweist auf den Prototyp.
 
-Beim ersten Start richtet sich das Spiel einige Sekunden lang ein, danach geht es schneller. Am besten klingt es mit Kopfhörern, dafür gibt es in den Einstellungen Raumklang.
+Beim ersten Start lädt der Browser rund 20 MB und richtet das Spiel einige Sekunden lang ein, danach geht es schneller. Auf einem schwächeren Rechner hilft es, in den Einstellungen die Grafik herunterzustellen. Am besten klingt es mit Kopfhörern, dafür gibt es in den Einstellungen Raumklang.
 
 ## Steuerung
 
@@ -30,7 +30,7 @@ Spielstand und Einstellungen bleiben im Browser auf dem eigenen Gerät.
 
 ## Technik
 
-Geschrieben in TypeScript und reinem WebGPU, ohne Engine. Es gibt keine Bild-, Modell- oder Tondateien: Formen, Oberflächen, Klänge, Musik und Stimmen werden beim Start berechnet. Deshalb lädt der Browser nur rund 200 kB.
+Geschrieben in TypeScript und reinem WebGPU, ohne Engine und ohne Bibliotheken im fertigen Spiel. Oberflächen, viele Gegenstände und die Geräusche stammen von echten Vorlagen, alle frei nutzbar ([Quellen](docs/QUELLEN.md)).
 
 ## Der Prototyp
 
